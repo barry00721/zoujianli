@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人简历 - 测绘工程专业</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#165DFF',
+                        secondary: '#36BFFA',
+                        dark: '#1D2939',
+                        light: '#F9FAFB'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+            .card-hover {
+                transition: transform 0.3s ease, box-shadow 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans text-dark">
+    <!-- 顶部导航 -->
+    <nav class="fixed w-full bg-white/90 backdrop-blur-sm shadow-sm z-50 transition-all duration-300" id="navbar">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="text-xl font-bold text-primary">
+                <i class="fa fa-user-circle mr-2"></i>个人简历
+            </div>
+            <div class="hidden md:flex space-x-6">
+                <a href="#about" class="text-gray-600 hover:text-primary transition-colors">关于我</a>
+                <a href="#education" class="text-gray-600 hover:text-primary transition-colors">教育背景</a>
+                <a href="#skills" class="text-gray-600 hover:text-primary transition-colors">专业技能</a>
+                <a href="#projects" class="text-gray-600 hover:text-primary transition-colors">项目经验</a>
+                <a href="#contact" class="text-gray-600 hover:text-primary transition-colors">联系方式</a>
+            </div>
+            <button class="md:hidden text-gray-600" id="menuToggle">
+                <i class="fa fa-bars text-xl"></i>
+            </button>
+        </div>
+        <!-- 移动端菜单 -->
+        <div class="md:hidden hidden bg-white shadow-lg absolute w-full" id="mobileMenu">
+            <div class="container mx-auto px-4 py-2 flex flex-col space-y-3">
+                <a href="#about" class="text-gray-600 hover:text-primary py-2 transition-colors">关于我</a>
+                <a href="#education" class="text-gray-600 hover:text-primary py-2 transition-colors">教育背景</a>
+                <a href="#skills" class="text-gray-600 hover:text-primary py-2 transition-colors">专业技能</a>
+                <a href="#projects" class="text-gray-600 hover:text-primary py-2 transition-colors">项目经验</a>
+                <a href="#contact" class="text-gray-600 hover:text-primary py-2 transition-colors">联系方式</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 头部横幅 -->
+    <header class="pt-24 pb-16 md:pt-32 md:pb-24 bg-gradient-to-br from-primary to-secondary text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4 text-shadow">测绘工程专业</h1>
+            <p class="text-xl md:text-2xl max-w-3xl mx-auto opacity-90">
+                西南林业大学大三学生 | 空间信息技术爱好者 | 数据处理与分析
+            </p>
+            <div class="mt-8 flex justify-center space-x-4">
+                <a href="#contact" class="bg-white text-primary hover:bg-gray-100 px-6 py-3 rounded-full font-medium transition-colors flex items-center">
+                    <i class="fa fa-envelope mr-2"></i>联系我
+                </a>
+                <a href="#" class="bg-white/20 hover:bg-white/30 px-6 py-3 rounded-full font-medium backdrop-blur-sm transition-colors flex items-center">
+                    <i class="fa fa-download mr-2"></i>下载简历
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-16">
+        <!-- 关于我 -->
+        <section id="about" class="mb-20">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-dark inline-block relative">
+                    关于我
+                    <span class="absolute -bottom-3 left-0 w-full h-1 bg-primary/30"></span>
+                </h2>
+            </div>
+            <div class="max-w-3xl mx-auto bg-white rounded-xl shadow-md p-8 md:p-10">
+                <div class="flex flex-col md:flex-row items-center">
+                    <div class="mb-6 md:mb-0 md:mr-8">
+                        <img src="https://picsum.photos/id/1012/300/300" alt="个人照片" class="w-40 h-40 md:w-48 md:h-48 rounded-full object-cover border-4 border-primary/20 shadow-lg">
+                    </div>
+                    <div class="text-left">
+                        <h3 class="text-2xl font-bold mb-3">邹大功</h3>
+                        <p class="text-gray-600 mb-4">
+                            我是西南林业大学测绘工程专业大三学生，对空间信息技术、遥感应用和地理信息系统有着浓厚兴趣。
+                        </p>
+                        <p class="text-gray-600 mb-4">
+                            我热衷于利用遥感和GIS技术解决实际问题，尤其在生态环境监测、城市规划和自然资源管理等领域有深入学习。我具备良好的团队合作精神和沟通能力，善于学习新技术，并将其应用到实际项目中。
+                        </p>
+                        <div class="flex flex-wrap gap-3 mt-4">
+                            <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">测绘工程</span>
+                            <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">遥感技术</span>
+                            <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">地理信息系统</span>
+                            <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">空间数据分析</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 教育背景 -->
+        <section id="education" class="mb-20">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-dark inline-block relative">
+                    教育背景
+                    <span class="absolute -bottom-3 left-0 w-full h-1 bg-primary/30"></span>
+                </h2>
+            </div>
+            <div class="max-w-3xl mx-auto">
+                <div class="relative">
+                    <!-- 时间线 -->
+                    <div class="absolute left-0 md:left-1/2 h-full w-1 bg-gray-200 transform md:-translate-x-1/2"></div>
+                    
+                    <!-- 大学 -->
+                    <div class="relative mb-12">
+                        <div class="flex flex-col md:flex-row items-start">
+                            <div class="md:w-1/2 md:pr-8 md:text-right order-2 md:order-1 mt-4 md:mt-0">
+                                <div class="bg-white p-6 rounded-lg shadow-md card-hover">
+                                    <h3 class="text-xl font-bold text-primary mb-2">西南林业大学</h3>
+                                    <p class="text-gray-600 mb-1">测绘工程 | 本科</p>
+                                    <p class="text-gray-500 text-sm">2022.09 - 至今</p>
+                                    <div class="mt-3">
+                                        <p class="text-gray-700 mb-2"><i class="fa fa-star text-yellow-500 mr-2"></i>主修课程：</p>
+                                        <div class="flex flex-wrap gap-2">
+                                            <span class="px-2 py-1 bg-gray-100 rounded text-xs">测量学</span>
+                                            <span class="px-2 py-1 bg-gray-100 rounded text-xs">误差理论与测量平差基础</span>
+                                            <span class="px-2 py-1 bg-gray-100 rounded text-xs">大地测量学基础</span>
+                                            <span class="px-2 py-1 bg-gray-100 rounded text-xs">地理信息系统原理</span>
+                                            <span class="px-2 py-1 bg-gray-100 rounded text-xs">遥感原理与应用</span>
+                                            <span class="px-2 py-1 bg-gray-100 rounded text-xs">工程测量学</span>
+                                            <span class="px-2 py-1 bg-gray-100 rounded text-xs">摄影测量学</span>
+                                            <span class="px-2 py-1 bg-gray-100 rounded text-xs">地图学</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="md:w-12 flex justify-center order-1 md:order-2">
+                                <div class="w-6 h-6 rounded-full bg-primary border-4 border-white shadow-md z-10"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 高中 -->
+                    <div class="relative">
+                        <div class="flex flex-col md:flex-row items-start">
+                            <div class="md:w-1/2 md:pr-8 hidden md:block"></div>
+                            <div class="md:w-12 flex justify-center order-1 md:order-2">
+                                <div class="w-6 h-6 rounded-full bg-secondary border-4 border-white shadow-md z-10"></div>
+                            </div>
+                            <div class="md:w-1/2 md:pl-8 order-2 md:order-3 mt-4 md:mt-0">
+                                <div class="bg-white p-6 rounded-lg shadow-md card-hover">
+                                    <h3 class="text-xl font-bold text-secondary mb-2">文山市第一中学</h3>
+                                    <p class="text-gray-600 mb-1">理科</p>
+                                    <p class="text-gray-500 text-sm">2019.09 - 2022.06</p>
+                                    <div class="mt-3">
+                                        <p class="text-gray-700 mb-2"><i class="fa fa-trophy text-yellow-500 mr-2"></i>荣誉奖项：</p>
+                                        <ul class="text-gray-600 list-disc list-inside text-sm">
+                                            <li>校级三好学生</li>
+                                            <li>文山市第一中学足球比赛二等奖</li>
+                                            <li>优秀毕业生</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 专业技能 -->
+        <section id="skills" class="mb-20">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-dark inline-block relative">
+                    专业技能
+                    <span class="absolute -bottom-3 left-0 w-full h-1 bg-primary/30"></span>
+                </h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-4xl mx-auto">
+                <!-- 测绘技能 -->
+                <div class="bg-white rounded-xl shadow-md p-6 card-hover">
+                    <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                        <i class="fa fa-map-signs text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">测绘技能</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span>熟练掌握全站仪、水准仪、GPS接收机等测量仪器的使用</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span>具备地形测量、控制测量、工程测量等外业工作能力</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span>掌握测量数据处理、平差计算和成果整理方法</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span>熟悉测绘项目的组织实施和质量控制流程</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 遥感技术 -->
+                <div class="bg-white rounded-xl shadow-md p-6 card-hover">
+                    <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                        <i class="fa fa-satellite text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">遥感技术</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span>掌握遥感图像的预处理、增强和分类方法</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span>熟悉ENVI、ERDAS等遥感图像处理软件操作</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span>了解遥感生态指数（RSEI）等生态环境评价方法</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span>具备遥感图像解译和专题信息提取能力</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- GIS技能 -->
+                <div class="bg-white rounded-xl shadow-md p-6 card-hover">
+                    <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                        <i class="fa fa-map-o text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">GIS技能</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span>熟练使用ArcGIS进行空间数据处理和分析</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span>掌握空间数据库的建立、管理和维护方法</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span>具备空间分析、网络分析和叠加分析能力</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span>了解WebGIS开发和地图可视化技术</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 编程能力 -->
+                <div class="bg-white rounded-xl shadow-md p-6 card-hover">
+                    <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                        <i class="fa fa-code text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">编程能力</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span>掌握Python基础编程，熟悉GDAL、ArcPy等库</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span>了解SQL语言，能够进行数据库查询和管理</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span>具备简单的脚本编写和自动化处理能力</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span>了解HTML/CSS基础，能够制作简单网页</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 数据处理 -->
+                <div class="bg-white rounded-xl shadow-md p-6 card-hover">
+                    <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                        <i class="fa fa-database text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">数据处理</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span>熟练使用Excel进行数据整理和分析</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span>掌握SPSS基础统计分析方法</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span>了解Matlab在测绘数据处理中的应用</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span>具备数据可视化和图表制作能力</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 软技能 -->
+                <div class="bg-white rounded-xl shadow-md p-6 card-hover">
+                    <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                        <i class="fa fa-users text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">软技能</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span>良好的团队合作和沟通协调能力</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span>较强的问题分析和解决能力</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span>积极主动，具备较强的学习能力</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span>良好的时间管理和任务规划能力</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 项目经验 -->
+        <section id="projects" class="mb-20">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-dark inline-block relative">
+                    项目经验
+                    <span class="absolute -bottom-3 left-0 w-full h-1 bg-primary/30"></span>
+                </h2>
+            </div>
+            <div class="max-w-4xl mx-auto">
+                <!-- 项目1 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden mb-8 card-hover">
+                    <div class="md:flex">
+                        <div class="md:flex-shrink-0">
+                            <img src="https://picsum.photos/id/1031/600/400" alt="遥感生态指数(RSEI)分析项目" class="h-48 w-full object-cover md:w-48">
+                        </div>
+                        <div class="p-8">
+                            <div class="uppercase tracking-wide text-sm text-primary font-semibold">课程实习项目</div>
+                            <h3 class="block mt-1 text-lg leading-tight font-medium text-gray-900">基于Landsat影像的昆明市遥感生态指数(RSEI)分析</h3>
+                            <p class="mt-2 text-gray-600">
+                                该项目利用Landsat 8卫星影像，通过ENVI和ArcGIS软件，对昆明市2020-2023年的生态环境质量进行了遥感监测和评价。主要工作包括影像预处理、生态指标提取、RSEI指数构建和时空变化分析。
+                            </p>
+                            <div class="mt-4">
+                                <h4 class="font-medium text-gray-700 mb-2">主要职责：</h4>
+                                <ul class="list-disc list-inside text-gray-600 space-y-1">
+                                    <li>负责遥感影像的辐射定标、大气校正等预处理工作</li>
+                                    <li>参与绿度(NDVI)、湿度(WET)、干度(NDBSI)和热度(LST)指标的提取</li>
+                                    <li>利用主成分分析法构建遥感生态指数(RSEI)</li>
+                                    <li>对昆明市生态环境质量进行时空变化分析和评价</li>
+                                </ul>
+                            </div>
+                            <div class="mt-4 flex flex-wrap gap-2">
+                                <span class="px-3 py-1 bg-gray-100 rounded-full text-xs">Landsat影像</span>
+                                <span class="px-3 py-1 bg-gray-100 rounded-full text-xs">RSEI指数</span>
+                                <span class="px-3 py-1 bg-gray-100 rounded-full text-xs">ENVI</span>
+                                <span class="px-3 py-1 bg-gray-100 rounded-full text-xs">ArcGIS</span>
+                                <span class="px-3 py-1 bg-gray-100 rounded-full text-xs">生态环境评价</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 项目2 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden mb-8 card-hover">
+                    <div class="md:flex">
+                        <div class="md:flex-shrink-0">
+                            <img src="https://picsum.photos/id/1061/600/400" alt="校园地形图测绘项目" class="h-48 w-full object-cover md:w-48">
+                        </div>
+                        <div class="p-8">
+                            <div class="uppercase tracking-wide text-sm text-primary font-semibold">测量学实习</div>
+                            <h3 class="block mt-1 text-lg leading-tight font-medium text-gray-900">西南林业大学校园地形图测绘</h3>
+                            <p class="mt-2 text-gray-600">
+                                该项目是测量学课程的综合实习，要求在校园内完成1:500比例尺地形图的测绘工作。项目组由5名学生组成，采用全站仪数字化测图方法，完成了约0.5平方公里区域的地形测量。
+                            </p>
+                            <div class="mt-4">
+                                <h4 class="font-medium text-gray-700 mb-2">主要职责：</h4>
+                                <ul class="list-disc list-inside text-gray-600 space-y-1">
+                                    <li>参与平面控制网和高程控制网的布设与观测</li>
+                                    <li>负责全站仪碎部测量，采集地形地物特征点</li>
+                                    <li>参与外业数据的检查和整理工作</li>
+                                    <li>使用CASS软件进行地形图的绘制和编辑</li>
+                                </ul>
+                            </div>
+                            <div class="mt-4 flex flex-wrap gap-2">
+                                <span class="px-3 py-1 bg-gray-100 rounded-full text-xs">控制测量</span>
+                                <span class="px-3 py-1 bg-gray-100 rounded-full text-xs">碎部测量</span>
+                                <span class="px-3 py-1 bg-gray-100 rounded-full text-xs">全站仪</span>
+                                <span class="px-3 py-1 bg-gray-100 rounded-full text-xs">CASS</span>
+                                <span class="px-3 py-1 bg-gray-100 rounded-full text-xs">数字测图</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 项目3 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <div class="md:flex">
+                        <div class="md:flex-shrink-0">
+                            <img src="https://picsum.photos/id/1039/600/400" alt="GIS空间分析项目" class="h-48 w-full object-cover md:w-48">
+                        </div>
+                        <div class="p-8">
+                            <div class="uppercase tracking-wide text-sm text-primary font-semibold">GIS课程设计</div>
+                            <h3 class="block mt-1 text-lg leading-tight font-medium text-gray-900">昆明市公共服务设施可达性分析</h3>
+                            <p class="mt-2 text-gray-600">
+                                该项目利用ArcGIS网络分析工具，对昆明市主城区的教育、医疗等公共服务设施的空间可达性进行了分析。通过网络数据集构建、服务区分析和可达性评价，为城市公共服务设施优化布局提供了参考。
+                            </p>
+                            <div class="mt-4">
+                                <h4 class="font-medium text-gray-700 mb-2">主要职责：</h4>
+                                <ul class="list-disc list-inside text-gray-600 space-y-1">
+                                    <li>收集和整理昆明市道路网络和公共服务设施数据</li>
+                                    <li>使用ArcGIS构建网络数据集和进行网络分析</li>
+                                    <li>进行服务区分析和可达性评价</li>
+                                    <li>制作分析结果专题地图和可视化图表</li>
+                                </ul>
+                            </div>
+                            <div class="mt-4 flex flex-wrap gap-2">
+                                <span class="px-3 py-1 bg-gray-100 rounded-full text-xs">ArcGIS</span>
+                                <span class="px-3 py-1 bg-gray-100 rounded-full text-xs">网络分析</span>
+                                <span class="px-3 py-1 bg-gray-100 rounded-full text-xs">服务区分析</span>
+                                <span class="px-3 py-1 bg-gray-100 rounded-full text-xs">可达性评价</span>
+                                <span class="px-3 py-1 bg-gray-100 rounded-full text-xs">专题制图</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 联系方式 -->
+        <section id="contact" class="mb-16">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-dark inline-block relative">
+                    联系方式
+                    <span class="absolute -bottom-3 left-0 w-full h-1 bg-primary/30"></span>
+                </h2>
+            </div>
+            <div class="max-w-3xl mx-auto bg-white rounded-xl shadow-md p-8 md:p-10">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-xl font-bold mb-6">联系信息</h3>
+                        <ul class="space-y-4">
+                            <li class="flex items-center">
+                                <div class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center mr-4">
+                                    <i class="fa fa-envelope text-primary"></i>
+                                </div>
+                                <span class="text-gray-700">308807946@qq.com</span>
+                            </li>
+                            <li class="flex items-center">
+                                <div class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center mr-4">
+                                    <i class="fa fa-phone text-primary"></i>
+                                </div>
+                                <span class="text-gray-700">15987670774</span>
+                            </li>
+                            <li class="flex items-center">
+                                <div class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center mr-4">
+                                    <i class="fa fa-map-marker text-primary"></i>
+                                </div>
+                                <span class="text-gray-700">云南省昆明市盘龙区</span>
+                            </li>
+                            <li class="flex items-center">
+                                <div class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center mr-4">
+                                    <i class="fa fa-graduation-cap text-primary"></i>
+                                </div>
+                                <span class="text-gray-700">西南林业大学测绘工程专业</span>
+                            </li>
+                        </ul>
+                        <div class="mt-8">
+                            <h3 class="text-xl font-bold mb-4">社交媒体</h3>
+                            <div class="flex space-x-4">
+                                <a href="#" class="w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center text-white hover:bg-blue-600 transition-colors">
+                                    <i class="fa fa-weixin"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 bg-red-500 rounded-full flex items-center justify-center text-white hover:bg-red-600 transition-colors">
+                                    <i class="fa fa-github"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 bg-blue-400 rounded-full flex items-center justify-center text-white hover:bg-blue-500 transition-colors">
+                                    <i class="fa fa-linkedin"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 bg-yellow-500 rounded-full flex items-center justify-center text-white hover:bg-yellow-600 transition-colors">
+                                    <i class="fa fa-qq"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-6">发送消息</h3>
+                        <form>
+                            <div class="mb-4">
+                                <label for="name" class="block text-gray-700 mb-2">姓名</label>
+                                <input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition-colors" placeholder="请输入您的姓名">
+                            </div>
+                            <div class="mb-4">
+                                <label for="email" class="block text-gray-700 mb-2">邮箱</label>
+                                <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition-colors" placeholder="请输入您的邮箱">
+                            </div>
+                            <div class="mb-4">
+                                <label for="subject" class="block text-gray-700 mb-2">主题</label>
+                                <input type="text" id="subject" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition-colors" placeholder="请输入消息主题">
+                            </div>
+                            <div class="mb-6">
+                                <label for="message" class="block text-gray-700 mb-2">消息</label>
+                                <textarea id="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition-colors" placeholder="请输入您的消息内容"></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-primary hover:bg-primary/90 text-white font-medium py-3 px-4 rounded-lg transition-colors flex items-center justify-center">
+                                <i class="fa fa-paper-plane mr-2"></i>发送消息
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-dark text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <h3 class="text-xl font-bold mb-2">测绘工程专业个人简历</h3>
+                    <p class="text-gray-400">西南林业大学大三学生</p>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="#about" class="text-gray-400 hover:text-white transition-colors">关于我</a>
+                    <a href="#education" class="text-gray-400 hover:text-white transition-colors">教育背景</a>
+                    <a href="#skills" class="text-gray-400 hover:text-white transition-colors">专业技能</a>
+                    <a href="#projects" class="text-gray-400 hover:text-white transition-colors">项目经验</a>
+                    <a href="#contact" class="text-gray-400 hover:text-white transition-colors">联系方式</a>
+                </div>
+            </div>
+            <hr class="border-gray-700 my-8">
+            <div class="text-center text-gray-400">
+                <p>&copy; 2023 测绘工程专业个人简历. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 返回顶部按钮 -->
+    <button id="backToTop" class="fixed bottom-6 right-6 bg-primary/90 hover:bg-primary text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg transition-all duration-300 opacity-0 invisible">
+        <i class="fa fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // 导航栏滚动效果
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                navbar.classList.add('py-2', 'shadow-md');
+                navbar.classList.remove('py-3', 'shadow-sm');
+            } else {
+                navbar.classList.add('py-3', 'shadow-sm');
+                navbar.classList.remove('py-2', 'shadow-md');
+            }
+        });
+
+        // 移动端菜单切换
+        const menuToggle = document.getElementById('menuToggle');
+        const mobileMenu = document.getElementById('mobileMenu');
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // 平滑滚动
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // 关闭移动端菜单
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                }
+            });
+        });
+
+        // 返回顶部按钮
+        const backToTopButton = document.getElementById('backToTop');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                backToTopButton.classList.remove('opacity-0', 'invisible');
+                backToTopButton.classList.add('opacity-100', 'visible');
+            } else {
+                backToTopButton.classList.add('opacity-0', 'invisible');
+                backToTopButton.classList.remove('opacity-100', 'visible');
+            }
+        });
+
+        backToTopButton.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // 表单提交
+        const form = document.querySelector('form');
+        if (form) {
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+                alert('感谢您的消息！我会尽快与您联系。');
+                form.reset();
+            });
+        }
+    </script>
+</body>
+</html>
